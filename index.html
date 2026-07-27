@@ -1,0 +1,193 @@
+<div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333333; max-width: 900px; margin: auto; padding: 20px;">
+
+    <!-- HEADER SECTION -->
+    <header style="border-bottom: 3px solid #007BA6; padding-bottom: 10px; margin-bottom: 25px;">
+        <h1 style="color: #007BA6; margin-bottom: 5px;">Week 2 Submit: Data Representation &amp; Hexadecimal</h1>
+        <p style="color: #00796B; font-weight: bold; font-style: italic; margin-top: 0;">Instruction: Complete the practice questions below to demonstrate your understanding of binary, storage units, and hexadecimal. (Est. Time: 30 mins)</p>
+    </header>
+
+    <!-- STEP-BY-STEP INSTRUCTION BOX -->
+    <section style="background-color: #eef7fa; border-left: 5px solid #007BA6; border-radius: 8px; padding: 20px; margin-bottom: 30px;">
+        <h2 style="color: #007BA6; margin-top: 0; font-size: 20px;">How to Complete &amp; Submit Your Work</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 15px;">
+            <div style="background: #ffffff; padding: 12px; border-radius: 6px; border: 1px solid #bce0ed;">
+                <strong style="color: #007BA6;">Step 1: Answer</strong>
+                <p style="margin: 5px 0 0 0; font-size: 14px;">Type your response into each question box below.</p>
+            </div>
+            <div style="background: #ffffff; padding: 12px; border-radius: 6px; border: 1px solid #bce0ed;">
+                <strong style="color: #007BA6;">Step 2: Add</strong>
+                <p style="margin: 5px 0 0 0; font-size: 14px;">Click the green <strong>"Add to Final Response"</strong> button after each question.</p>
+            </div>
+            <div style="background: #ffffff; padding: 12px; border-radius: 6px; border: 1px solid #bce0ed;">
+                <strong style="color: #007BA6;">Step 3: Copy</strong>
+                <p style="margin: 5px 0 0 0; font-size: 14px;">Scroll down to the bottom box and click <strong>"Copy All to Clipboard"</strong>.</p>
+            </div>
+            <div style="background: #ffffff; padding: 12px; border-radius: 6px; border: 1px solid #bce0ed;">
+                <strong style="color: #007BA6;">Step 4: Paste</strong>
+                <p style="margin: 5px 0 0 0; font-size: 14px;">Paste your compiled answer straight into the Canvas assignment entry box.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PART A: CONCEPTUAL QUESTIONS -->
+    <section style="margin-bottom: 35px;">
+        <h2 style="color: #007BA6; border-bottom: 2px solid #e0e0e0; padding-bottom: 5px;">Part A: Why Computers Use Binary &amp; Storage Units</h2>
+        
+        <!-- QUESTION 1 -->
+        <div style="background-color: #ffffff; border: 1px solid #007BA6; border-radius: 8px; padding: 20px; margin-bottom: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h3 style="color: #007BA6; margin-top: 0; margin-bottom: 5px;">Question 1: Purpose of Binary</h3>
+                <span id="q1_badge" style="background-color: #f5f5f5; color: #666; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: bold;">Not Added Yet</span>
+            </div>
+            <p style="margin-bottom: 12px;">Explain why computers store and process data using <strong style="color: #C62828;">Binary</strong> (0s and 1s) rather than decimal numbers. <em>(Hint: Think about transistor switches and electrical signals.)</em></p>
+            <textarea id="q1_text" rows="4" style="width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-family: inherit; font-size: 15px;" placeholder="Type your answer here..."></textarea>
+            <button onclick="addQuestion(1, 'Purpose of Binary', 'q1_text', 'q1_badge')" style="background-color: #00796B; color: #ffffff; border: none; padding: 9px 16px; font-size: 14px; border-radius: 4px; cursor: pointer; font-weight: bold; margin-top: 10px;">+ Add to Final Response</button>
+        </div>
+
+        <!-- QUESTION 2 -->
+        <div style="background-color: #ffffff; border: 1px solid #007BA6; border-radius: 8px; padding: 20px; margin-bottom: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h3 style="color: #007BA6; margin-top: 0; margin-bottom: 5px;">Question 2: Binary Storage Units (IEC Standards)</h3>
+                <span id="q2_badge" style="background-color: #f5f5f5; color: #666; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: bold;">Not Added Yet</span>
+            </div>
+            <p style="margin-bottom: 12px;">What is the difference between decimal storage units (e.g. Kilobyte = 1,000 Bytes) and IEC binary storage units (e.g. <strong style="color: #C62828;">Kibibyte / KiB</strong> = 1,024 Bytes)? Why do computer scientists use IEC units?</p>
+            <textarea id="q2_text" rows="4" style="width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-family: inherit; font-size: 15px;" placeholder="Type your answer here..."></textarea>
+            <button onclick="addQuestion(2, 'Binary Storage Units', 'q2_text', 'q2_badge')" style="background-color: #00796B; color: #ffffff; border: none; padding: 9px 16px; font-size: 14px; border-radius: 4px; cursor: pointer; font-weight: bold; margin-top: 10px;">+ Add to Final Response</button>
+        </div>
+    </section>
+
+    <!-- PART B: HEXADECIMAL PRACTISE & CALCULATIONS -->
+    <section style="margin-bottom: 35px;">
+        <h2 style="color: #007BA6; border-bottom: 2px solid #e0e0e0; padding-bottom: 5px;">Part B: Hexadecimal Practise &amp; Applications</h2>
+
+        <!-- QUESTION 3 -->
+        <div style="background-color: #ffffff; border: 1px solid #007BA6; border-radius: 8px; padding: 20px; margin-bottom: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h3 style="color: #007BA6; margin-top: 0; margin-bottom: 5px;">Question 3: Binary to Hex Conversion</h3>
+                <span id="q3_badge" style="background-color: #f5f5f5; color: #666; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: bold;">Not Added Yet</span>
+            </div>
+            <p style="margin-bottom: 12px;">Convert the 8-bit binary number <strong style="color: #C62828;">1011 1101</strong> into Hexadecimal. Show your full step-by-step working out (splitting into nibbles and converting each).</p>
+            <textarea id="q3_text" rows="4" style="width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-family: inherit; font-size: 15px;" placeholder="Show your working and state your final Hex answer..."></textarea>
+            <button onclick="addQuestion(3, 'Binary to Hex Conversion', 'q3_text', 'q3_badge')" style="background-color: #00796B; color: #ffffff; border: none; padding: 9px 16px; font-size: 14px; border-radius: 4px; cursor: pointer; font-weight: bold; margin-top: 10px;">+ Add to Final Response</button>
+        </div>
+
+        <!-- QUESTION 4 -->
+        <div style="background-color: #ffffff; border: 1px solid #007BA6; border-radius: 8px; padding: 20px; margin-bottom: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h3 style="color: #007BA6; margin-top: 0; margin-bottom: 5px;">Question 4: Hex to Binary &amp; Decimal Conversion</h3>
+                <span id="q4_badge" style="background-color: #f5f5f5; color: #666; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: bold;">Not Added Yet</span>
+            </div>
+            <p style="margin-bottom: 12px;">Convert the Hexadecimal value <strong style="color: #C62828;">4E</strong> into:
+            <br>&bull; <strong>a) An 8-bit binary number</strong>
+            <br>&bull; <strong>b) A decimal (denary) number</strong>
+            <br>Show your working for both parts.</p>
+            <textarea id="q4_text" rows="5" style="width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-family: inherit; font-size: 15px;" placeholder="a) Binary working and answer...&#10;b) Decimal working and answer..."></textarea>
+            <button onclick="addQuestion(4, 'Hex to Binary & Decimal', 'q4_text', 'q4_badge')" style="background-color: #00796B; color: #ffffff; border: none; padding: 9px 16px; font-size: 14px; border-radius: 4px; cursor: pointer; font-weight: bold; margin-top: 10px;">+ Add to Final Response</button>
+        </div>
+
+        <!-- QUESTION 5 -->
+        <div style="background-color: #ffffff; border: 1px solid #007BA6; border-radius: 8px; padding: 20px; margin-bottom: 20px;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <h3 style="color: #007BA6; margin-top: 0; margin-bottom: 5px;">Question 5: Why Use Hexadecimal?</h3>
+                <span id="q5_badge" style="background-color: #f5f5f5; color: #666; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: bold;">Not Added Yet</span>
+            </div>
+            <p style="margin-bottom: 12px;">Give two reasons why humans prefer to use <strong style="color: #C62828;">Hexadecimal</strong> instead of binary when working with computers, and name <strong>two real-world examples</strong> where hex is used.</p>
+            <textarea id="q5_text" rows="4" style="width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-family: inherit; font-size: 15px;" placeholder="Two reasons for using Hex:&#10;1) ...&#10;2) ...&#10;&#10;Two real-world examples:&#10;1) ...&#10;2) ..."></textarea>
+            <button onclick="addQuestion(5, 'Why Use Hexadecimal', 'q5_text', 'q5_badge')" style="background-color: #00796B; color: #ffffff; border: none; padding: 9px 16px; font-size: 14px; border-radius: 4px; cursor: pointer; font-weight: bold; margin-top: 10px;">+ Add to Final Response</button>
+        </div>
+    </section>
+
+    <!-- MASTER SUBMISSION OUTPUT AREA -->
+    <section style="background-color: #e0f2f1; border: 2px solid #00796B; border-radius: 8px; padding: 25px; margin-bottom: 30px;">
+        <h2 style="color: #007BA6; margin-top: 0;">Compiled Canvas Submission Box</h2>
+        <p style="color: #00796B; font-weight: bold; margin-bottom: 10px;">Instruction: Check that all your answers appear below. When ready, click "Copy All Answers to Clipboard" and paste into Canvas.</p>
+        
+        <textarea id="masterOutput" readonly rows="12" style="width: 100%; box-sizing: border-box; padding: 12px; border: 1px solid #00796B; border-radius: 6px; font-family: monospace; font-size: 14px; background-color: #ffffff; color: #333333;" placeholder="Your compiled answers will appear here as you click the green buttons above..."></textarea>
+
+        <div style="display: flex; gap: 15px; align-items: center; flex-wrap: wrap; margin-top: 15px;">
+            <button onclick="copyToClipboard()" style="background-color: #007BA6; color: #ffffff; border: none; padding: 12px 24px; font-size: 16px; border-radius: 6px; cursor: pointer; font-weight: bold;">📋 Copy All Answers to Clipboard</button>
+            <span id="copyNotification" style="color: #2e7d32; font-weight: bold; display: none;">✅ Copied to clipboard! Ready to paste into Canvas.</span>
+        </div>
+    </section>
+
+</div>
+
+<!-- JAVASCRIPT LOGIC -->
+<script>
+    // Store user answers in a structured object
+    const answers = {
+        1: { title: "Purpose of Binary", content: "" },
+        2: { title: "Binary Storage Units (IEC)", content: "" },
+        3: { title: "Binary to Hex Conversion", content: "" },
+        4: { title: "Hex to Binary & Decimal", content: "" },
+        5: { title: "Why Use Hexadecimal", content: "" }
+    };
+
+    // Add individual answer to the master compilation box
+    function addQuestion(qNum, title, textId, badgeId) {
+        const textValue = document.getElementById(textId).value.trim();
+        const badge = document.getElementById(badgeId);
+
+        if (textValue === "") {
+            alert("Please type an answer into Question " + qNum + " before adding it!");
+            return;
+        }
+
+        answers[qNum].content = textValue;
+
+        // Update badge UI
+        badge.style.backgroundColor = "#e8f5e9";
+        badge.style.color = "#1b5e20";
+        badge.innerText = "Added to Submission ✓";
+
+        // Rebuild master output
+        rebuildMasterOutput();
+    }
+
+    // Rebuild full submission string
+    function rebuildMasterOutput() {
+        let compiledText = "=========================================\n";
+        compiledText += "YEAR 9 COMPUTER SCIENCE - WEEK 2 SUBMISSION\n";
+        compiledText += "Topic: Data Representation & Hexadecimal\n";
+        compiledText += "=========================================\n\n";
+
+        let addedCount = 0;
+
+        for (let i = 1; i <= 5; i++) {
+            if (answers[i].content !== "") {
+                compiledText += `--- QUESTION ${i}: ${answers[i].title} ---\n`;
+                compiledText += `${answers[i].content}\n\n`;
+                addedCount++;
+            }
+        }
+
+        if (addedCount === 0) {
+            document.getElementById('masterOutput').value = "";
+        } else {
+            document.getElementById('masterOutput').value = compiledText;
+        }
+    }
+
+    // Copy compiled string to system clipboard
+    function copyToClipboard() {
+        const masterText = document.getElementById('masterOutput');
+        
+        if (masterText.value.trim() === "") {
+            alert("Your submission box is empty! Please answer the questions and click '+ Add to Final Response' first.");
+            return;
+        }
+
+        masterText.select();
+        masterText.setSelectionRange(0, 99999); // For mobile device compatibility
+
+        navigator.clipboard.writeText(masterText.value).then(function() {
+            const notif = document.getElementById('copyNotification');
+            notif.style.display = "inline";
+            setTimeout(function() {
+                notif.style.display = "none";
+            }, 4000);
+        }).catch(function(err) {
+            alert("Could not automatically copy. Please select the text inside the box manually and press Ctrl+C or Cmd+C.");
+        });
+    }
+</script>
